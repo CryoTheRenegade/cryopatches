@@ -1,7 +1,7 @@
 {
-  "created_at": "",
-  "description": "",
-  "download_url": "",
+  "created_at": "2026-12-25T21:16:09",
+  "description": "## 1.0.0 (2026-12-25)\n\n### ✨ New Features\n\n* **Sound Connect:** Add `Morphe YouTube Music Quick Access` patch ([0451d13](https://github.com/CryoTheRenegade/cryopatches/commit/0451d13efc25d7a2062f1cb81fcdf91c18674de9))",
+  "download_url": "https://github.com/CryoTheRenegade/cryopatches/releases/download/v1.0.0/patches-1.0.0.mpp",
   "signature_download_url": "",
-  "version": ""
+  "version": "1.0.0"
 }
