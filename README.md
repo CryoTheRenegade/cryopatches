@@ -17,11 +17,11 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 ## Patches list
 
 <!-- PATCHES_START -->
-> **[v1.0.0](https://github.com/CryoTheRenegade/cryopatches/releases/tag/v1.0.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**1 patch** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.1.0](https://github.com/CryoTheRenegade/cryopatches/releases/tag/v1.1.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**3 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
-| 1 | [**Sony \| Sound Connect**](PATCHES.md#sony--sound-connect-comsonysongpalmdr) | 1 | `13.3.0`, `12.4.2` | [`com.sony.songpal.mdr`](https://play.google.com/store/apps/details?id=com.sony.songpal.mdr) |
+| 1 | [**Sony \| Sound Connect**](PATCHES.md#sony--sound-connect-comsonysongpalmdr) | 3 | `13.3.0` | [`com.sony.songpal.mdr`](https://play.google.com/store/apps/details?id=com.sony.songpal.mdr) |
 <!-- PATCHES_END -->
 
 ### Morphe YouTube Music Quick Access
