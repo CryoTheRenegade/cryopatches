@@ -30,6 +30,20 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 - A patched Sound Connect has a different signature, so uninstall the original app first. This removes its local data.
 - After patching, open Quick Access in Sound Connect, select YouTube Music and allow the permissions it asks for.
 
+### Disable data collection
+
+- Requires Sound Connect 13.3.0.
+- Stops Sony usage and personal data logging, Firebase Analytics, Crashlytics, ads, push notification registration and the
+  advertising ID.
+- Also removes Listening History, which works by sending the songs you play to Sony.
+- The app still downloads content from Sony, such as firmware updates, device images and music rankings.
+
+### Remove Sony account sign-in
+
+- Requires Sound Connect 13.3.0.
+- Removes the cloud backup of settings, which needs an account.
+- Activity and Adaptive Sound Control work without an account, and keep their data on the device.
+
 ## Building locally
 
 Run `./gradlew buildAndroid`. The patches file is `patches/build/libs/patches-*.mpp`, which can be applied with
